@@ -1,0 +1,242 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">import { useState } from 'react';</p>
+<p class="p1">import svgPaths from '../../imports/svg-yt2bm0ai2p';</p>
+<p class="p1">import imgFreepikEnhance195522 from "figma:asset/3d36e7b8a9ed53dc24ebadf8359b92ce132f8639.png";</p>
+<p class="p1">import imgMethalEmblemeGif1 from "figma:asset/d4cac7f2796a10cc5be8207007455d63540dd784.png";</p>
+<p class="p1">import { imgFreepikEnhance195521 } from "../../imports/svg-ottum";</p>
+<p class="p2"><br></p>
+<p class="p1">export default function ResponsiveLandingPage() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const [currentLang, setCurrentLang] = useState&lt;'FR' | 'EN'&gt;('FR');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const content = {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>FR: {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>date: "À compter du 18 novembre 2025,",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>description: "les sites industriels de Bodycote d'Amiens, Beaugency, Billy-Berclau, Billy-Berclau Induction, Condé-sur-Noireau, la Monnerie-le-Montel, Lagny-sur-Marne, le Subdray, St-Aubin-lès-Elbeuf et St-Nicolas d'Aliermont, repris par Arcole et le groupe Benalu-Legras deviennent",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brand: "Methal.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>comingSoon: "Notre futur site sera prochainement en ligne.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contact: "Contact",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>question: "Une question ?\nContactez-nous :",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>follow: "Suivez nous sur :"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>EN: {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>date: "As of November 18, 2025,",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>description: "the Bodycote industrial sites of Amiens, Beaugency, Billy-Berclau, Billy-Berclau Induction, Condé-sur-Noireau, la Monnerie-le-Montel, Lagny-sur-Marne, le Subdray, St-Aubin-lès-Elbeuf and St-Nicolas d'Aliermont, acquired by Arcole and the Benalu-Legras group become",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brand: "Methal.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>comingSoon: "Our future site will be online soon.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contact: "Contact",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>question: "Any questions?\nContact us:",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>follow: "Follow us on:"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const t = content[currentLang];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>return (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div className="relative min-h-screen w-full bg-white overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{/* Background Image with Mask */}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className="absolute inset-0 -left-[3%] -top-[20%] w-[125%] h-[130%]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>className="w-full h-full"</p>
+<p class="p1"><span class="Apple-converted-space">          </span>style={{<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>maskImage: `url('${imgFreepikEnhance195521}')`,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>WebkitMaskImage: `url('${imgFreepikEnhance195521}')`,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>maskSize: '100% 100%',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>WebkitMaskSize: '100% 100%',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>maskRepeat: 'no-repeat',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>WebkitMaskRepeat: 'no-repeat',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>maskPosition: 'center',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>WebkitMaskPosition: 'center'</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>src={imgFreepikEnhance195522}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>alt=""<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>className="w-full h-full object-cover"</p>
+<p class="p1"><span class="Apple-converted-space">          </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>{/* Main Content Container */}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className="relative z-10 min-h-screen flex flex-col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* Header with Language Switcher */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header className="w-full flex justify-end p-4 md:p-6 lg:p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="bg-[#ff5002] rounded-[18.5px] h-[37px] w-[84px] relative flex items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="absolute left-[2px] top-[2px] bottom-[2px] w-[33px] bg-white rounded-full" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>onClick={() =&gt; setCurrentLang('FR')}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>className="relative z-10 px-2 font-['Commissioner',sans-serif] font-medium text-[16px] leading-none transition-colors"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>style={{ color: currentLang === 'FR' ? '#ff5002' : 'white' }}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>FR</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span className="text-white mx-1"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>onClick={() =&gt; setCurrentLang('EN')}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>className="relative z-10 px-2 font-['Commissioner',sans-serif] font-medium text-[16px] leading-none transition-colors"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>style={{ color: currentLang === 'EN' ? '#ff5002' : 'white' }}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>EN</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* Logo and Tagline */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="px-4 md:px-8 lg:px-16 pt-8 md:pt-12 lg:pt-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="flex items-center gap-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{/* Methal Logo SVG */}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;svg className="w-[300px] md:w-[400px] lg:w-[500px] h-auto" fill="none" viewBox="0 0 866.361 124.908"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;g&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2e37f300} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p1c7b3780} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p144da00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p384c2bc0} fill="#FF4600" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p38b40100} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/g&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">          </span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>{/* Tagline */}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;svg className="w-full max-w-[600px] h-auto" fill="none" viewBox="0 0 869.107 27.5594"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;g&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p16699b00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2440ed80} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p302b4600} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p5e72000} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p37971c00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p247d0f00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p5c5ea00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p1a6af840} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p159327f0} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p7590b40} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p30258700} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p3e0b73b0} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p26c6b680} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p32d36100} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2695ef00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2d0ac4c0} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p3219d900} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p332ea880} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p36b8f680} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p1bd00e00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p18f15f00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.pb03e500} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p13ee0b00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2b2f5b00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p3c8cb800} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p31c3cc00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p386d4f80} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p35670f00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p27bbc300} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p37c90480} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.pc57c800} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p997da00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p34405680} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.pa9bd00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p3fbd7a00} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p34cf9fb0} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p38247c70} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p12d29d80} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p2fb71c40} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p3028b000} fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/g&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* Main Content */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="flex-1 px-4 md:px-8 lg:px-16 py-8 md:py-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="max-w-4xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{/* Main Text Content */}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="mb-12 md:mb-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="text-white font-['Commissioner',sans-serif] font-medium text-base md:text-lg lg:text-xl mb-6 leading-relaxed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span className="font-bold text-[#ff5002]"&gt;{t.date}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{' '}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{t.description}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{' '}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span className="font-bold text-white"&gt;{t.brand}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">              </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="text-[#ff5002] font-['Commissioner',sans-serif] font-bold text-2xl md:text-3xl lg:text-[34px] leading-tight mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{t.comingSoon}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>{/* Contact Button */}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button className="bg-[#ff5002] text-white font-['Commissioner',sans-serif] font-semibold text-base px-8 py-4 rounded-full uppercase hover:bg-[#e64802] transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{t.contact}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>{/* Footer Section */}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{/* Contact Info */}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-white font-['Commissioner',sans-serif] text-base whitespace-pre-line"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{t.question}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>{/* LinkedIn Logo */}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="flex items-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="text-white font-['Commissioner',sans-serif] text-base"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>{t.follow}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                  </span>href="https://www.linkedin.com"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                  </span>target="_blank"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                  </span>rel="noopener noreferrer"</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>className="inline-block hover:opacity-80 transition-opacity"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;svg className="w-[51px] h-[51px]" fill="none" viewBox="0 0 51.2186 51.2186"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;path<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                      </span>clipRule="evenodd"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                      </span>d={svgPaths.p14d77640}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                      </span>fill="#FF5002"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                      </span>fillRule="evenodd"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* Bottom Right Logo */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="fixed bottom-4 right-4 md:bottom-8 md:right-8 z-20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="relative w-[120px] h-[120px] md:w-[180px] md:h-[180px] lg:w-[228px] lg:h-[228px]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{/* Background Circle SVG */}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;svg className="absolute inset-0 w-full h-full" fill="none" viewBox="0 0 228 228"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;g clipPath="url(#clip0_1_158)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;path d={svgPaths.p7790d00} fill="#FF4600" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/g&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;defs&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;clipPath id="clip0_1_158"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;rect fill="white" height="228" width="228" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/clipPath&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/defs&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{/* Animated Logo */}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;img<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>src={imgMethalEmblemeGif1}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>alt="Methal Logo"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">              </span>className="absolute inset-0 w-full h-full object-cover"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p1">}</p>
+</body>
+</html>
